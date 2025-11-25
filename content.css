@@ -1,0 +1,84 @@
+/* YouTube-specific ad blocking CSS */
+
+/* Video ads */
+.video-ads,
+.ytp-ad-module,
+.ytp-ad-overlay-container,
+.ytp-ad-text-overlay,
+.ytp-ad-image-overlay,
+.ytp-ad-player-overlay,
+.ytp-ad-progress-list,
+ytd-promoted-sparkles-web-renderer,
+ytd-promoted-video-renderer,
+ytd-compact-promoted-video-renderer,
+ytd-promoted-sparkles-text-search-renderer {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  height: 0 !important;
+  width: 0 !important;
+  position: absolute !important;
+  left: -9999px !important;
+}
+
+/* Banner and display ads */
+#masthead-ad,
+.ytd-display-ad-renderer,
+ytd-display-ad-renderer,
+ytd-statement-banner-renderer,
+ytd-banner-promo-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-ad-slot-renderer,
+.ytd-merch-shelf-renderer {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Sidebar and companion ads */
+ytd-action-companion-ad-renderer,
+#player-ads,
+#panels.ytd-watch-flexy {
+  display: none !important;
+}
+
+/* Overlay ads */
+.ytp-ad-overlay-close-button,
+.ytp-ce-element {
+  display: none !important;
+}
+
+/* Sponsored content markers */
+[id^="player-ads"],
+[class*="ad-showing"],
+[class*="ad-interrupting"] {
+  display: none !important;
+}
+
+/* General ad blocking (fallback) */
+iframe[src*="doubleclick"],
+iframe[src*="googlesyndication"],
+iframe[src*="googleadservices"],
+div[class*="ad-"],
+div[id*="ad-"],
+ins.adsbygoogle {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  position: absolute !important;
+  left: -9999px !important;
+}
+
+/* Hide ad containers */
+.ad-container,
+.ad-wrapper,
+.ads-container,
+.advertisement,
+.banner-ad,
+.sponsored,
+[data-ad-slot],
+[data-ad-client] {
+  display: none !important;
+}
+

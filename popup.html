@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>YouTube Ad Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🎬 YouTube Ad Blocker</h1>
+    </div>
+    
+    <div class="stats">
+      <div class="stat-item">
+        <div class="stat-number" id="blockedCount">0</div>
+        <div class="stat-label">YouTube Ads Blocked</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="toggle-container">
+        <label class="switch">
+          <input type="checkbox" id="toggleSwitch" checked>
+          <span class="slider"></span>
+        </label>
+        <span class="toggle-label" id="statusLabel">Protection Enabled</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="resetBtn" class="btn btn-secondary">Reset Counter</button>
+    </div>
+
+    <div class="info">
+      <p class="info-text">Blocks all YouTube ads including video ads, banners, overlays, and automatically skips unskippable ads!</p>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
