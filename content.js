@@ -34,7 +34,6 @@
     'ytd-action-companion-ad-renderer',
     'ytd-watch-next-secondary-results-renderer .ytd-compact-promoted-item-renderer',
     '#player-ads',
-    '#panels.ytd-watch-flexy',
     
     // Overlay ads
     '.ytp-ad-overlay-close-button',
@@ -52,8 +51,6 @@
     'iframe[src*="doubleclick"]',
     'iframe[src*="googlesyndication"]',
     'iframe[src*="googleadservices"]',
-    'div[class*="ad-"]',
-    'div[id*="ad-"]',
     'ins.adsbygoogle'
   ];
 
@@ -78,20 +75,21 @@
   }
 
   // Remove ad elements
+  // Remove ad elements
   function removeAds() {
     let blockedCount = 0;
     
     allSelectors.forEach(selector => {
       const elements = document.querySelectorAll(selector);
       elements.forEach(el => {
-        if (el && el.parentNode) {
+        // Safety check: don't remove the video player itself
+        if (el && el.parentNode && !el.classList.contains('html5-video-player') && el.tagName !== 'VIDEO') {
           el.style.display = 'none';
           el.remove();
           blockedCount++;
         }
       });
     });
-
     // Auto-click skip button
     clickSkipButton();
 
