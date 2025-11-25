@@ -1,0 +1,5 @@
+# Ignore Chrome generated declarativeNetRequest metadata
+_metadata/
+
+# Ignore IDE config
+.idea/

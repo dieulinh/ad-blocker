@@ -1,11 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    <linearGradient id="shieldGradient48" x1="24" y1="2" x2="24" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4CAF50"/>
+      <stop offset="100%" stop-color="#2E7D32"/>
     </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.3"/>
+    </filter>
   </defs>
-  <rect width="48" height="48" rx="8" fill="url(#grad)"/>
-  <circle cx="24" cy="24" r="16" fill="none" stroke="white" stroke-width="3"/>
-  <path d="M24 8 L24 40 M8 24 L40 24" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <!-- Shield background with shadow -->
+  <path d="M24 3L6 9V21C6 31.5 13.5 41 24 44C34.5 41 42 31.5 42 21V9L24 3Z" fill="url(#shieldGradient48)" filter="url(#shadow)"/>
+  <!-- Inner shield border -->
+  <path d="M24 6L9 11V21C9 29.5 15 37.5 24 40C33 37.5 39 29.5 39 21V11L24 6Z" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <!-- Play button with slash -->
+  <g transform="translate(17, 17)">
+    <!-- Play triangle -->
+    <path d="M2 1L2 13L12 7L2 1Z" fill="white" opacity="0.95"/>
+    <!-- Diagonal slash -->
+    <line x1="0" y1="14" x2="14" y2="0" stroke="#FF5252" stroke-width="3" stroke-linecap="round"/>
+  </g>
 </svg>

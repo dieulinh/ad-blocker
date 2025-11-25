@@ -1,11 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    <linearGradient id="shieldGradient128" x1="64" y1="4" x2="64" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4CAF50"/>
+      <stop offset="100%" stop-color="#2E7D32"/>
     </linearGradient>
+    <filter id="shadow128">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.3"/>
+    </filter>
   </defs>
-  <rect width="128" height="128" rx="20" fill="url(#grad2)"/>
-  <circle cx="64" cy="64" r="42" fill="none" stroke="white" stroke-width="8"/>
-  <path d="M64 22 L64 106 M22 64 L106 64" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  <!-- Shield background with shadow -->
+  <path d="M64 8L16 24V56C16 84 36 110 64 118C92 110 112 84 112 56V24L64 8Z" fill="url(#shieldGradient128)" filter="url(#shadow128)"/>
+  <!-- Inner shield border -->
+  <path d="M64 16L24 29V56C24 79 40 100 64 106C88 100 104 79 104 56V29L64 16Z" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="2"/>
+  <!-- Play button with slash -->
+  <g transform="translate(44, 44)">
+    <!-- Play triangle background -->
+    <circle cx="20" cy="20" r="24" fill="rgba(255,255,255,0.1)"/>
+    <!-- Play triangle -->
+    <path d="M10 5L10 35L35 20L10 5Z" fill="white" opacity="0.95"/>
+    <!-- Diagonal slash -->
+    <line x1="3" y1="37" x2="37" y2="3" stroke="#FF5252" stroke-width="7" stroke-linecap="round"/>
+  </g>
 </svg>

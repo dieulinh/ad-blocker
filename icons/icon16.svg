@@ -1,5 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <rect width="16" height="16" rx="3" fill="#667eea"/>
-  <path d="M8 2 L8 14 M8 8 L14 8" stroke="white" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="8" cy="8" r="5" fill="none" stroke="white" stroke-width="1.5"/>
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shieldGradient16" x1="8" y1="1" x2="8" y2="15" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4CAF50"/>
+      <stop offset="100%" stop-color="#2E7D32"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield background -->
+  <path d="M8 1L2 3.5V7.5C2 11 4.5 14 8 15C11.5 14 14 11 14 7.5V3.5L8 1Z" fill="url(#shieldGradient16)"/>
+  <!-- Play button with slash -->
+  <g transform="translate(5, 5)">
+    <!-- Play triangle -->
+    <path d="M1 0.5L1 5.5L4.5 3L1 0.5Z" fill="white" opacity="0.9"/>
+    <!-- Diagonal slash -->
+    <line x1="0" y1="5.5" x2="6" y2="0.5" stroke="#FF5252" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
 </svg>
